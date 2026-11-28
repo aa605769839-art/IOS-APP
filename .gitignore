@@ -1,0 +1,12 @@
+# 构建产物
+build/
+Payload/
+*.ipa
+*.xcarchive
+DerivedData/
+
+# XcodeGen 生成，不入库
+SpinApp.xcodeproj/
+
+# 系统杂项
+.DS_Store
