@@ -1,0 +1,8 @@
+name: Mac test
+on: [push]
+jobs:
+  mac:
+    runs-on: macos-14
+    steps:
+      - run: sw_vers
+      - run: xcodebuild -version
