@@ -1,7 +1,0 @@
-name: Mac15 test
-on: [push]
-jobs:
-  mac:
-    runs-on: macos-15
-    steps:
-      - run: sw_vers
