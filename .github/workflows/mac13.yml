@@ -1,0 +1,7 @@
+name: Mac13 test
+on: [push]
+jobs:
+  mac:
+    runs-on: macos-13
+    steps:
+      - run: sw_vers
